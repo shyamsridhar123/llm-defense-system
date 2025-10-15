@@ -31,13 +31,13 @@ This is a **frontend-only prototype** - all data is client-side mocked. `generat
 ## Page Structure & Navigation
 
 ### Route Organization
-```
+\`\`\`
 /                → System Overview (dashboard with metrics/charts)
 /alerts          → Alert Management (table view with detail panel)
 /review          → Human-in-the-Loop Review (queue-based workflow)
 /workflow        → Action Workflow (pipeline visualization)
 /insights        → AI Insights (future: advanced analytics)
-```
+\`\`\`
 
 ### Navigation Pattern
 Every page includes `<DashboardHeader>` and `<Navigation>` components. Critical alerts count is calculated per-page and passed to header.
@@ -57,11 +57,11 @@ Every page includes `<DashboardHeader>` and `<Navigation>` components. Critical 
 
 ### Threat Color System (`lib/utils/threat-colors.ts`)
 Use **semantic color helpers** instead of hardcoding:
-```typescript
+\`\`\`typescript
 getThreatColor(level)      // text-destructive, text-warning, etc.
 getThreatBgColor(level)    // bg-destructive/10 border-destructive/20
 getThreatBadgeColor(level) // bg-destructive text-destructive-foreground
-```
+\`\`\`
 
 ### Chart Components Pattern
 All charts use **Recharts library** with consistent styling:
@@ -72,19 +72,19 @@ All charts use **Recharts library** with consistent styling:
 ## Development Workflow
 
 ### Build & Development
-```bash
+\`\`\`bash
 pnpm dev          # Start dev server (http://localhost:3000)
 pnpm build        # Production build (used in CI/CD)
 pnpm lint         # ESLint check (auto-ignored in builds)
-```
+\`\`\`
 
 ### Build Configuration (`next.config.mjs`)
 **Build errors are intentionally ignored** during CI/CD:
-```javascript
+\`\`\`javascript
 eslint: { ignoreDuringBuilds: true }
 typescript: { ignoreBuildErrors: true }
 images: { unoptimized: true }
-```
+\`\`\`
 This is a **v0.app pattern** for rapid prototyping. For production, re-enable strict checks.
 
 ### Tech Stack Dependencies
@@ -103,18 +103,18 @@ UI components are from shadcn/ui (configured in `components.json`):
 - Components use `class-variance-authority` for variants
 
 ### Common Component Imports
-```typescript
+\`\`\`typescript
 import { Card } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
-```
+\`\`\`
 
 ### Icon System
 Use **lucide-react** for all icons:
-```typescript
+\`\`\`typescript
 import { Shield, AlertTriangle, CheckCircle, XCircle } from "lucide-react"
-```
+\`\`\`
 
 ## Key Conventions
 
@@ -130,10 +130,10 @@ import { Shield, AlertTriangle, CheckCircle, XCircle } from "lucide-react"
 
 ### File Path Aliases
 Use `@/` alias for imports (configured in `tsconfig.json`):
-```typescript
+\`\`\`typescript
 import { mockAlerts } from "@/lib/mock-data"  // ✅ Correct
 import { mockAlerts } from "../lib/mock-data" // ❌ Avoid
-```
+\`\`\`
 
 ## Security Domain Knowledge
 
