@@ -3,16 +3,24 @@
 import { Card } from "@/components/ui/card"
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip, Legend } from "recharts"
 
-const COLORS = ["#54B848", "#35B234", "#7BC96F", "#A8D5A1", "#C8E6C9"]
+const TD_GREEN_COLORS = [
+  "#54B848", // TD Primary Green
+  "#35B234", // TD American Green
+  "#7BC96F", // TD Light Green
+  "#003F2D", // TD Dark Green
+  "#A8D5A1", // TD Pale Green
+]
 
 export function AttackVectorChart() {
   const data = [
-    { name: "Prompt Injection", value: 450 },
-    { name: "Jailbreak Attempt", value: 280 },
-    { name: "Data Exfiltration", value: 180 },
-    { name: "Role Manipulation", value: 320 },
-    { name: "Code Injection", value: 150 },
+    { name: "Prompt Injection", value: 450, fill: "#54B848" },
+    { name: "Jailbreak Attempt", value: 280, fill: "#35B234" },
+    { name: "Data Exfiltration", value: 180, fill: "#7BC96F" },
+    { name: "Role Manipulation", value: 320, fill: "#003F2D" },
+    { name: "Code Injection", value: 150, fill: "#A8D5A1" },
   ]
+
+  console.log("[v0] Pie chart data with colors:", data)
 
   return (
     <Card className="p-4 bg-card border-border h-full">
@@ -31,7 +39,7 @@ export function AttackVectorChart() {
             strokeWidth={2}
           >
             {data.map((entry, index) => (
-              <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
+              <Cell key={`cell-${index}`} fill={entry.fill} style={{ fill: entry.fill }} />
             ))}
           </Pie>
           <Tooltip
@@ -42,10 +50,7 @@ export function AttackVectorChart() {
               color: "#1f2937",
             }}
           />
-          <Legend
-            iconType="circle"
-            formatter={(value, entry: any) => <span style={{ color: "#1f2937" }}>{value}</span>}
-          />
+          <Legend iconType="circle" formatter={(value) => <span style={{ color: "#1f2937" }}>{value}</span>} />
         </PieChart>
       </ResponsiveContainer>
     </Card>
