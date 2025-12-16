@@ -2,7 +2,7 @@
 
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { Shield, AlertTriangle, Eye, Sparkles, Activity } from "lucide-react"
+import { Shield, AlertTriangle, Eye, Sparkles, GitBranch } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 export function Navigation() {
@@ -13,7 +13,7 @@ export function Navigation() {
     { href: "/alerts", label: "Alerts", icon: AlertTriangle },
     { href: "/review", label: "Review", icon: Eye },
     { href: "/insights", label: "AI Insights", icon: Sparkles },
-    { href: "/workflow", label: "Operations", icon: Activity },
+    { href: "/workflow", label: "Workflow", icon: GitBranch },
   ]
 
   return (
