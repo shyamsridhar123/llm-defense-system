@@ -16,16 +16,16 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "TD Bank - LLM Security Command Center",
+  title: "Contoso Bank - LLM Security Command Center",
   description: "Multi-layer LLM defense system with prompt injection monitoring and human-in-the-loop review",
   icons: {
-    icon: "/td-logo.png",
-    apple: "/td-logo.png",
+    icon: "/contoso-logo.png",
+    apple: "/contoso-logo.png",
   },
   openGraph: {
-    title: "TD Bank - LLM Security Command Center",
+    title: "Contoso Bank - LLM Security Command Center",
     description: "Multi-layer LLM defense system with prompt injection monitoring and human-in-the-loop review",
-    images: ["/td-logo.png"],
+    images: ["/contoso-logo.png"],
   },
     generator: 'v0.app'
 }

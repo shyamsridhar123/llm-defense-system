@@ -4,21 +4,21 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Light mode with TD Bank brand colors */
+  /* Light mode with Contoso Bank brand colors */
   --background: oklch(0.98 0.005 145);
   --foreground: oklch(0.15 0.01 165);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.15 0.01 165);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.15 0.01 165);
-  /* TD Bank primary green #54B848 */
+  /* Contoso Bank primary green #54B848 */
   --primary: oklch(0.68 0.18 145);
   --primary-foreground: oklch(1 0 0);
   --secondary: oklch(0.95 0.01 145);
   --secondary-foreground: oklch(0.15 0.01 165);
   --muted: oklch(0.96 0.005 145);
   --muted-foreground: oklch(0.45 0.01 165);
-  /* TD Bank accent green #35B234 */
+  /* Contoso Bank accent green #35B234 */
   --accent: oklch(0.62 0.2 140);
   --accent-foreground: oklch(1 0 0);
   --destructive: oklch(0.58 0.22 25);
@@ -26,19 +26,19 @@
   --border: oklch(0.9 0.01 145);
   --input: oklch(0.9 0.01 145);
   --ring: oklch(0.68 0.18 145);
-  /* TD Bank green for success states */
+  /* Contoso Bank green for success states */
   --success: oklch(0.68 0.18 145);
   --success-foreground: oklch(1 0 0);
   --warning: oklch(0.65 0.15 120);
   --warning-foreground: oklch(1 0 0);
-  /* Chart colors using TD Bank green variations */
-  --chart-1: oklch(0.68 0.18 145); /* Primary TD green */
+  /* Chart colors using Contoso Bank green variations */
+  --chart-1: oklch(0.68 0.18 145); /* Primary Contoso green */
   --chart-2: oklch(0.58 0.22 25); /* Red for critical */
-  --chart-3: oklch(0.62 0.2 140); /* Medium TD green */
-  --chart-4: oklch(0.55 0.16 155); /* Darker TD green */
-  --chart-5: oklch(0.75 0.15 150); /* Lighter TD green */
+  --chart-3: oklch(0.62 0.2 140); /* Medium Contoso green */
+  --chart-4: oklch(0.55 0.16 155); /* Darker Contoso green */
+  --chart-5: oklch(0.75 0.15 150); /* Lighter Contoso green */
   --radius: 0.5rem;
-  /* TD Bank dark green #003F2D for sidebar */
+  /* Contoso Bank dark green #003F2D for sidebar */
   --sidebar: oklch(0.22 0.08 165);
   --sidebar-foreground: oklch(0.98 0.01 165);
   --sidebar-primary: oklch(0.68 0.18 145);

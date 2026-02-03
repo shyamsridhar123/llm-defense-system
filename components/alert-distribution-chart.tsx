@@ -23,7 +23,7 @@ export function AlertDistributionChart({ metrics }: AlertDistributionChartProps)
       case "High":
         return "#d97706" // amber for high alerts
       case "Medium":
-        return "#54B848" // TD primary green
+        return "#54B848" // Contoso primary green
       case "Low":
         return "#86efac" // light green
       default:
