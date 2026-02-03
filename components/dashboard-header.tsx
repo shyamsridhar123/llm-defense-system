@@ -13,7 +13,7 @@ export function DashboardHeader({ criticalAlerts }: DashboardHeaderProps) {
       <div className="flex items-center justify-between px-4 md:px-6 py-4">
         <div className="flex items-center gap-3">
           <div className="flex items-center gap-2 md:gap-3">
-            <Image src="/contoso-logo.png" alt="Contoso Bank" width={40} height={40} className="h-8 w-8 md:h-10 md:w-10" />
+            <Image src="/shield-logo.jpg" alt="LLM Defense" width={40} height={40} className="h-8 w-8 md:h-10 md:w-10 rounded" />
             <div className="flex flex-col">
               <h1 className="text-base md:text-xl font-semibold text-foreground">LLM Security Command Center</h1>
               <p className="text-xs text-muted-foreground hidden sm:block">Multi-Layer Defense System</p>
