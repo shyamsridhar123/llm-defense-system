@@ -3,12 +3,12 @@
 import { Card } from "@/components/ui/card"
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip, Legend } from "recharts"
 
-const TD_GREEN_COLORS = [
-  "#54B848", // TD Primary Green
-  "#35B234", // TD American Green
-  "#7BC96F", // TD Light Green
-  "#003F2D", // TD Dark Green
-  "#A8D5A1", // TD Pale Green
+const CONTOSO_GREEN_COLORS = [
+  "#54B848", // Contoso Primary Green
+  "#35B234", // Contoso American Green
+  "#7BC96F", // Contoso Light Green
+  "#003F2D", // Contoso Dark Green
+  "#A8D5A1", // Contoso Pale Green
 ]
 
 export function AttackVectorChart() {
